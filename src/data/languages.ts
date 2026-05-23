@@ -1,0 +1,88 @@
+import type { Language } from "@/types";
+
+export const languages: Language[] = [
+  {
+    id: "es",
+    name: "Spanish",
+    nativeName: "Español",
+    flag: "🇪🇸",
+    isAvailable: true,
+  },
+  {
+    id: "fr",
+    name: "French",
+    nativeName: "Français",
+    flag: "🇫🇷",
+    isAvailable: true,
+  },
+  {
+    id: "de",
+    name: "German",
+    nativeName: "Deutsch",
+    flag: "🇩🇪",
+    isAvailable: true,
+  },
+  {
+    id: "it",
+    name: "Italian",
+    nativeName: "Italiano",
+    flag: "🇮🇹",
+    isAvailable: true,
+  },
+  {
+    id: "pt",
+    name: "Portuguese",
+    nativeName: "Português",
+    flag: "🇧🇷",
+    isAvailable: true,
+  },
+  {
+    id: "ja",
+    name: "Japanese",
+    nativeName: "日本語",
+    flag: "🇯🇵",
+    isAvailable: true,
+  },
+  {
+    id: "zh",
+    name: "Chinese",
+    nativeName: "中文",
+    flag: "🇨🇳",
+    isAvailable: true,
+  },
+  {
+    id: "ar",
+    name: "Arabic",
+    nativeName: "العربية",
+    flag: "🇸🇦",
+    isAvailable: true,
+  },
+  {
+    id: "ko",
+    name: "Korean",
+    nativeName: "한국어",
+    flag: "🇰🇷",
+    isAvailable: true,
+  },
+  {
+    id: "ru",
+    name: "Russian",
+    nativeName: "Русский",
+    flag: "🇷🇺",
+    isAvailable: true,
+  },
+  {
+    id: "hi",
+    name: "Hindi",
+    nativeName: "हिन्दी",
+    flag: "🇮🇳",
+    isAvailable: true,
+  },
+  {
+    id: "tr",
+    name: "Turkish",
+    nativeName: "Türkçe",
+    flag: "🇹🇷",
+    isAvailable: true,
+  },
+];
